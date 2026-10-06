@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-GB" class="light">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('mat77-theme-v2') === 'dark' ? 'dark' : 'light'
+          document.documentElement.classList.toggle('light', theme === 'light')
+          document.documentElement.classList.toggle('dark', theme === 'dark')
+          document.documentElement.style.colorScheme = theme
+        } catch (error) {
+          document.documentElement.classList.add('light')
+        }
+      })()
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f7f4" />
+    <title>MAT77 Ltd. | Consultancy in East Africa and study pathways abroad</title>
+    <meta name="title" content="MAT77 Ltd. | Consultancy in East Africa and study pathways abroad" />
+    <meta name="description" content="MAT77 Ltd. helps organisations in Uganda, Burundi and Rwanda with consultancy and sector work, and helps students with university, visa and travel pathways abroad." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="MAT77 Ltd." />
+    <meta name="keywords" content="MAT77, MAT77 Ltd, consultancy East Africa, Uganda consultancy, study abroad Uganda, university applications, student visas, Wing North South, Wing South North, Rwanda, Burundi, Netherlands liaison" />
+    <link rel="canonical" href="https://test.mattt77.com/" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MAT77 Ltd." />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:url" content="https://test.mattt77.com/" />
+    <meta property="og:title" content="MAT77 Ltd. | Consultancy in East Africa and study pathways abroad" />
+    <meta property="og:description" content="MAT77 Ltd. helps organisations deliver complex work, and helps students and professionals take up study and career opportunities abroad." />
+    <meta property="og:image" content="https://test.mattt77.com/logo.png" />
+    <meta property="og:image:alt" content="MAT77 Ltd. logo" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MAT77 Ltd. | Consultancy in East Africa and study pathways abroad" />
+    <meta name="twitter:description" content="MAT77 Ltd. helps organisations deliver complex work, and helps students and professionals take up study and career opportunities abroad." />
+    <meta name="twitter:image" content="https://test.mattt77.com/logo.png" />
+    <meta name="twitter:image:alt" content="MAT77 Ltd. logo" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "MAT77 Ltd.",
+      "legalName": "MAT77 Ltd.",
+      "url": "https://test.mattt77.com/",
+      "logo": "https://test.mattt77.com/logo.png",
+      "email": "hello@mat77.com",
+      "description": "MAT77 Ltd. helps organisations deliver complex work, and helps students and professionals take up study and career opportunities abroad.",
+      "areaServed": ["UG", "BI", "RW", "NL"],
+      "contactPoint": [
+        { "@type": "ContactPoint", "telephone": "+256794472279", "contactType": "customer service", "areaServed": "UG", "email": "hello@mat77.com", "availableLanguage": "English" },
+        { "@type": "ContactPoint", "telephone": "+25766340966", "contactType": "customer service", "areaServed": "BI", "email": "hello@mat77.com", "availableLanguage": "English" },
+        { "@type": "ContactPoint", "telephone": "+250735773789", "contactType": "customer service", "areaServed": "RW", "email": "hello@mat77.com", "availableLanguage": "English" },
+        { "@type": "ContactPoint", "telephone": "+31685818238", "contactType": "customer support", "areaServed": "NL", "email": "hello@mat77.com", "availableLanguage": "English" }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

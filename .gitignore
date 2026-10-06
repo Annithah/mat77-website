@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+.env
+.env.local
+*.log
+node_modules/
+dist/
+.kilo/
+backend/public/assets/
+*.zip

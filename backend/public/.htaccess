@@ -1,0 +1,16 @@
+Options -MultiViews
+RewriteEngine On
+RewriteBase /
+
+# Let the Node API handle these paths.
+RewriteRule ^api(/|$) - [L]
+RewriteRule ^health$ - [L]
+RewriteRule ^uploads(/|$) - [L]
+
+# Keep real files (JS, CSS, images) as-is.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Single-page app: send everything else to index.html
+RewriteRule ^ index.html [L]
